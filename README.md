@@ -38,23 +38,7 @@ Total Images: **7,200 MRI scans (1,800 per class)**.
 
 Pipeline:
 
-MRI Image
-↓
-Preprocessing & Data Augmentation
-↓
-EfficientNet-B4
-+
-DenseNet-121
-↓
-Feature Concatenation
-↓
-SE Attention Module
-↓
-Dropout
-↓
-Fully Connected Layer
-↓
-Softmax Classification
+MRI Image->Preprocessing & Data Augmentation->EfficientNet-B4+DenseNet-121->Feature Concatenation->SE Attention Module->Dropout->Fully Connected Layer->Softmax Classification
 
 ---
 
