@@ -1,6 +1,6 @@
 # 🧠 DenseEf: Brain Tumor MRI Classification
 
-DenseEf is a deep learning framework for automated multi-class brain tumor classification from MRI images. The model combines EfficientNet-B4 and DenseNet-121 using feature fusion with Squeeze-and-Excitation (SE) attention and an uncertainty-aware learning objective to improve classification performance while providing explainable predictions using Grad-CAM and LIME. fileciteturn0file0L19-L43
+DenseEf is a deep learning framework for automated multi-class brain tumor classification from MRI images. The model combines EfficientNet-B4 and DenseNet-121 using feature fusion with Squeeze-and-Excitation (SE) attention and an uncertainty-aware learning objective to improve classification performance while providing explainable predictions using Grad-CAM and LIME.
 
 ---
 
@@ -30,7 +30,7 @@ Classes:
 - Pituitary
 - No Tumor
 
-Total Images: **7,200 MRI scans (1,800 per class)**. fileciteturn0file0L137-L143
+Total Images: **7,200 MRI scans (1,800 per class)**.
 
 ---
 
@@ -69,7 +69,6 @@ Softmax Classification
 - Epochs: 8
 - Mixed Precision Training (AMP)
 
-fileciteturn0file0L259-L283
 
 ---
 
@@ -86,7 +85,6 @@ Overall Test Accuracy
 | No Tumor | 99.44% | 100% | 99.72% |
 | Pituitary | 100% | 100% | 100% |
 
-fileciteturn0file0L314-L352
 
 ---
 
@@ -137,7 +135,6 @@ Braintumer_classification.ipynb
 - Clinical deployment
 - Lightweight inference
 
-fileciteturn0file0L439-L535
 
 ---
 
@@ -158,7 +155,6 @@ If you use this repository in your research, please cite:
 - Kanis Mariam Modina
 - Md. Rezaul Karim Khan
 
-fileciteturn0file0L2-L16
 
 ---
 
